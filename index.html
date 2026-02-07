@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Моя биржа</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .box {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 12px;
+      width: 300px;
+    }
+    h1 {
+      text-align: center;
+    }
+    .currency {
+      display: flex;
+      justify-content: space-between;
+      margin: 10px 0;
+      padding: 8px;
+      background: #334155;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h1>Биржа</h1>
+
+  <div class="currency">
+    <span>USD</span>
+    <span id="usd"></span>
+  </div>
+
+  <div class="currency">
+    <span>EUR</span>
+    <span id="eur"></span>
+  </div>
+
+  <div class="currency">
+    <span>BTC</span>
+    <span id="btc"></span>
+  </div>
+</div>
+
+<script>
+  // 🔧 ТУТ МЕНЯЕШЬ КУРСА
+  const rates = {
+    usd: 38.50,
+    eur: 41.20,
+    btc: 43000
+  };
+
+  document.getElementById("usd").textContent = rates.usd + " грн";
+  document.getElementById("eur").textContent = rates.eur + " грн";
+  document.getElementById("btc").textContent = rates.btc + " $";
+</script>
+
+</body>
+</html>
